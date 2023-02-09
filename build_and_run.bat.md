@@ -8,7 +8,7 @@ SET EVECC_WD=C:\path\to\evecc\debug\
 SET EVELOADER2_WD=C:\path\to\eveloader2\debug\
 
 pushd %EVECC_WD%
-evecc.exe compilecode -o compiled.code -I %PY_SRC%\carbon\client -I %PY_SRC%\carbon\common -I %PY_SRC%\eve\common -I %PY_SRC%\eve\client -I
+evecc.exe compilecode -o compiled.code -I %PY_SRC%\carbon\client -I %PY_SRC%\carbon\common -I %PY_SRC%\eve\common -I %PY_SRC%\eve\client
 COPY compiled.code "C:\ProgramData\eveloader2\script"
 popd
 
